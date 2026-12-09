@@ -355,13 +355,6 @@ One can flip the Rank Theorem around to get a practical way to check that a subs
 Let's now focus on the opposite situation, submersions.
 For this case we will need to be able to identify some special points depending on the rank of the mapping.
 
-\begin{marginfigure}
-	\includegraphics{2_8-crit_pts.pdf}
-	\caption{Beware of the subtleties here. The map $F=\pi_x\circ i$ for the inclusion $i:\bT^2\hookrightarrow\R^3$ and the projection $\pi_x(x,y,z)=x$.
-		So $dF_p = d (\pi_x)_{i(p)} \circ d i_p$. The latter is zero if the image of $T_p\bT^2$ by $d i_p: T_p\bT^2\hookrightarrow T_{i(p)}\R^3$ is contained in the $yz$-plane (the reason will be clear by the end of the chapter): the critical points depicted here are exactly those points for which the tangent plane is the $yz$-plane.}
-	\label{fig:2_8-crit_pts}
-\end{marginfigure}
-
 \begin{definition}\idxdef{Regular point}\idxdef{Critical point}\idxdef{Regular value}\idxdef{Critical value}
 	Let $F:M^m \to N^n$, $m\geq n$, be a smooth map between smooth manifolds.
 	A point $p\in M$ is said to be a \emph{regular point} of $F$ if $dF$ has maximal rank $n$ at $p$, while it is called a \emph{critical point} otherwise.
@@ -369,6 +362,13 @@ For this case we will need to be able to identify some special points depending 
 	Similarly, a point $q\in N$ is called a \emph{regular value} if every point in $F^{-1}(q)$ is a regular point, and \emph{critical value} otherwise. If $q\not\in F(M)$, then $q$ is considered a regular value (in the sense that there is nothing to check in its preimage by $F$).
 	Cf. Figure~\ref{fig:2_8-crit_pts}.
 \end{definition}
+
+\begin{marginfigure}
+	\includegraphics{2_8-crit_pts.pdf}
+	\caption{Beware of the subtleties here. The map $F=\pi_x\circ i$ for the inclusion $i:\bT^2\hookrightarrow\R^3$ and the projection $\pi_x(x,y,z)=x$.
+		So $dF_p = d (\pi_x)_{i(p)} \circ d i_p$. The latter is zero if the image of $T_p\bT^2$ by $d i_p: T_p\bT^2\hookrightarrow T_{i(p)}\R^3$ is contained in the $yz$-plane (the reason will be clear by the end of the chapter): the critical points depicted here are exactly those points for which the tangent plane is the $yz$-plane.}
+	\label{fig:2_8-crit_pts}
+\end{marginfigure}
 
 With this definition at hand, we are ready to state one of the most important theorems in this lecture.
 Differently from the previous ones, the statement is not local.
