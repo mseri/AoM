@@ -7,7 +7,7 @@ In the Euclidean settings these are simply smooth maps that attach a vector to e
 \newthought{The step to abstract manifolds} is rather intuitive in this case: a vector field will be a map that, at each point of a manifold, picks a tangent vector at that point in a smooth way.
 
 \begin{definition}\label{def:vfield}\idxdef{Vector field}
-	A $C^k$-map $X: M \to TM$ with $\pi\circ X = \id_M$, or equivalently $X_p\in T_pM$ for all $p\in M$, is called \emph{$C^k$-vector field}. Here, the map $\pi:TM \to M$ is the projection that we defined when we introduced the tangent bundle $TM$ in Section~\ref{sec:tangentbundle}.
+	A $C^k$-map $X: M \to TM$ with $\pi\circ X = \id_M$, or equivalently $X_p\in T_pM$ for all $p\in M$, is called a \emph{$C^k$-vector field}. Here, the map $\pi:TM \to M$ is the projection that we defined when we introduced the tangent bundle $TM$ in Section~\ref{sec:tangentbundle}.
 	The vector field is smooth if it is a $C^k$-vector field\footnote{Observe that it needs to be $C^k$ w.r.t. both the differentiable structures on $M$ and $TM$.} for all $k\geq 1$.
 
 	We denote\footnote{Alternative notations are $\cT_0^1(M)$, $\cT(M)$ and $\Gamma(TM)$. The first two are related to vector fields being tensor fields of type $(1,0)$, a topic that we will discuss in the near future.} the set of smooth vector fields by $\fX(M)$.
@@ -201,7 +201,7 @@ Any vector field $X\in\fX(W)$ defines a derivation $\cX$ via $\cX(f) = Xf$. In f
 	\end{equation}
 	We can then think of $X$ as a map $W\to TW$ via $p\mapsto X_p$.
 	\marginnote{Challenge: count how many times we are using the isomorphism between derivations at points and tangent vectors in this proof.}
-	Since $X(f)=\cX(f)$ by construction, it is a smooth function for all $f\in C^\infty(W)$. Up to extending the coordinate functions to $C^\infty(W)$ by means of a cutoff function (Proposition~\ref{prop:cutoff}), this says that the components of $X$ are smooth, and thus $X$ is smooth as vector field by Exercise~\ref{ex:vfcomponents}, concluding the proof.
+	Since $X(f)=\cX(f)$ by construction, it is a smooth function for all $f\in C^\infty(W)$. Up to extending the coordinate functions to $C^\infty(W)$ by means of a cutoff function (Proposition~\ref{prop:cutoff}), this says that the components of $X$ are smooth, and thus $X$ is smooth as a vector field by Exercise~\ref{ex:vfcomponents}, concluding the proof.
 \end{proof}
 
 \begin{tcolorbox}
@@ -542,7 +542,7 @@ This justifies the following definition.
 \begin{definition}
 	Let $M$ be a smooth manifold and $X\in\fX(M)$.
 	For a given $p\in M$, we denote $I_p = \left(t^-(p), t^+(p)\right) \subset\R$, $0 \in I_p$, the maximal interval on which the unique integral curve $\gamma_p : I_p \to M$ of $X$ through $p$ is defined.
-	We call such curve $\gamma_p$ the \emph{maximal integral curve} of $X$ through $p$.
+	We call such a curve $\gamma_p$ the \emph{maximal integral curve} of $X$ through $p$.
 \end{definition}
 
 \begin{remark}
